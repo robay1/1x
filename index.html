@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>V-MAC | Veterinary Medicine and Animal Welfare Club</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-paw"></i>
+                    <span>V-MAC</span>
+                </div>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="menu-header">
+            <h3>Menu</h3>
+            <button class="close-menu" id="closeMenu">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="menu-items">
+            <li><a href="#home" class="menu-link">Home</a></li>
+            <li><a href="#notices" class="menu-link">Notices</a></li>
+            <li><a href="#about" class="menu-link">About Us</a></li>
+            <li><a href="#articles" class="menu-link">Articles</a></li>
+            <li><a href="#gallery" class="menu-link">Gallery</a></li>
+            <li><a href="#committee" class="menu-link">Committee</a></li>
+            <li><a href="#contact" class="menu-link">Contact</a></li>
+            <li class="settings-item">
+                <a href="#" id="settingsToggle">
+                    <i class="fas fa-cog"></i> Settings
+                </a>
+                <ul class="submenu" id="settingsSubmenu">
+                    <li><a href="#" id="customizeBtn">Customize</a></li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-icons">
+                <i class="fas fa-paw"></i>
+                <i class="fas fa-stethoscope"></i>
+                <i class="fas fa-dog"></i>
+            </div>
+            <h1>Veterinary Medicine and Animal Welfare Club</h1>
+            <p>Caring for Animals, Serving Humanity</p>
+        </div>
+    </section>
+
+    <!-- Notice Board -->
+    <section class="notice-section" id="notices">
+        <div class="container">
+            <div class="notice-board">
+                <div class="notice-header">
+                    <i class="fas fa-bullhorn"></i>
+                    <h2>Notice Board</h2>
+                </div>
+                <div class="notice-slider" id="noticeSlider">
+                    <div class="notice-item active">
+                        <p>Welcome to V-MAC! Stay tuned for upcoming events and activities.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <h2 class="section-title">About Us</h2>
+            <div class="about-content">
+                <div class="about-image" id="aboutImage">
+                    <img src="https://images.unsplash.com/photo-1530041539828-114de669390e?w=800" alt="V-MAC">
+                </div>
+                <div class="about-text" id="aboutText">
+                    <p>The Veterinary Medicine and Animal Welfare Club (V-MAC) is dedicated to promoting animal health, welfare, and veterinary education. We organize workshops, awareness campaigns, and community outreach programs to create a better world for animals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Articles Section -->
+    <section class="articles-section" id="articles">
+        <div class="container">
+            <h2 class="section-title">Articles</h2>
+            <div class="articles-grid" id="articlesGrid">
+                <!-- Articles will be loaded dynamically -->
+            </div>
+            <div class="see-more-container">
+                <button class="see-more-btn" id="seeMoreArticles" style="display: none;">See More Articles</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery-section" id="gallery">
+        <div class="container">
+            <h2 class="section-title">Gallery</h2>
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Gallery items will be loaded dynamically -->
+            </div>
+            <div class="see-more-container">
+                <button class="see-more-btn" id="seeMoreGallery" style="display: none;">See More Photos</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Committee Members -->
+    <section class="committee-section" id="committee">
+        <div class="container">
+            <h2 class="section-title">Committee Members</h2>
+            <div class="committee-grid" id="committeeGrid">
+                <!-- Committee members will be loaded dynamically -->
+            </div>
+            <div class="see-more-container">
+                <button class="see-more-btn" id="seeMoreCommittee" style="display: none;">See More Members</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comment Section -->
+    <section class="comment-section" id="comments">
+        <div class="container">
+            <h2 class="section-title">Leave a Comment</h2>
+            <form class="comment-form" id="commentForm">
+                <div class="form-group">
+                    <input type="text" id="commentName" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="commentEmail" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="commentMessage" rows="5" placeholder="Your Message" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">
+                    <i class="fas fa-paper-plane"></i> Submit Comment
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contact & Address -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Address</h3>
+                    <p>Gono Bishwabidyalay (Gono University)<br>
+                    Nolam, P.O. Mirzanagar via Savar Cantonment<br>
+                    Ashulia, Savar, Dhaka-1344, Bangladesh</p>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p><a href="mailto:vmac.gb.2025@gmail.com">vmac.gb.2025@gmail.com</a></p>
+                </div>
+                <div class="contact-card">
+                    <i class="fab fa-facebook"></i>
+                    <h3>Facebook</h3>
+                    <p><a href="https://www.facebook.com/share/1VV4Y153qe/" target="_blank">Visit our Facebook Page</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-paw"></i>
+                    <span>V-MAC</span>
+                </div>
+                <p>&copy; 2025 Veterinary Medicine and Animal Welfare Club. All rights reserved.</p>
+                <p class="developer">Developed by Robay Islam Chayon</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Admin Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Admin Login</h3>
+                <button class="close-modal" id="closeLoginModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" id="adminPassword" placeholder="Enter admin password" required>
+                </div>
+                <button type="submit" class="submit-btn">Login</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Admin Panel -->
+    <div class="admin-panel" id="adminPanel">
+        <div class="admin-header">
+            <h2>Admin Panel</h2>
+            <button class="close-admin" id="closeAdmin">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="admin-tabs">
+            <button class="tab-btn active" data-tab="notices">Notices</button>
+            <button class="tab-btn" data-tab="about">About Us</button>
+            <button class="tab-btn" data-tab="articles">Articles</button>
+            <button class="tab-btn" data-tab="gallery">Gallery</button>
+            <button class="tab-btn" data-tab="committee">Committee</button>
+            <button class="tab-btn" data-tab="password">Password</button>
+        </div>
+
+        <!-- Notices Tab -->
+        <div class="tab-content active" id="noticesTab">
+            <h3>Manage Notices</h3>
+            <form id="addNoticeForm">
+                <div class="form-group">
+                    <textarea id="noticeText" placeholder="Enter notice text" rows="3" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Add Notice</button>
+            </form>
+            <div class="admin-list" id="noticesList"></div>
+        </div>
+
+        <!-- About Us Tab -->
+        <div class="tab-content" id="aboutTab">
+            <h3>Manage About Us</h3>
+            <form id="updateAboutForm">
+                <div class="form-group">
+                    <label>Upload Image</label>
+                    <input type="file" id="aboutImageFile" accept="image/*">
+                </div>
+                <div class="form-group">
+                    <label>About Text</label>
+                    <textarea id="aboutTextArea" rows="6" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Update About Us</button>
+            </form>
+        </div>
+
+        <!-- Articles Tab -->
+        <div class="tab-content" id="articlesTab">
+            <h3>Manage Articles</h3>
+            <form id="addArticleForm">
+                <div class="form-group">
+                    <label>Article Image</label>
+                    <input type="file" id="articleImage" accept="image/*" required>
+                </div>
+                <div class="form-group">
+                    <label>Author Name</label>
+                    <input type="text" id="articleAuthor" placeholder="Enter author name" required>
+                </div>
+                <div class="form-group">
+                    <label>Article Title</label>
+                    <input type="text" id="articleTitle" placeholder="Enter article title" required>
+                </div>
+                <div class="form-group">
+                    <label>Article Content</label>
+                    <textarea id="articleContent" rows="8" placeholder="Enter full article content" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Add Article</button>
+            </form>
+            <div class="admin-list" id="articlesList"></div>
+        </div>
+
+        <!-- Gallery Tab -->
+        <div class="tab-content" id="galleryTab">
+            <h3>Manage Gallery</h3>
+            <form id="addGalleryForm">
+                <div class="form-group">
+                    <label>Upload Photo</label>
+                    <input type="file" id="galleryImage" accept="image/*" required>
+                </div>
+                <div class="form-group">
+                    <label>Caption</label>
+                    <input type="text" id="galleryCaption" placeholder="Enter photo caption" required>
+                </div>
+                <button type="submit" class="submit-btn">Add Photo</button>
+            </form>
+            <div class="admin-list" id="galleryList"></div>
+        </div>
+
+        <!-- Committee Tab -->
+        <div class="tab-content" id="committeeTab">
+            <h3>Manage Committee Members</h3>
+            <form id="addMemberForm">
+                <div class="form-group">
+                    <label>Member Photo</label>
+                    <input type="file" id="memberPhoto" accept="image/*" required>
+                </div>
+                <div class="form-group">
+                    <label>Name</label>
+                    <input type="text" id="memberName" placeholder="Enter member name" required>
+                </div>
+                <div class="form-group">
+                    <label>Position/Title</label>
+                    <input type="text" id="memberTitle" placeholder="Enter position" required>
+                </div>
+                <div class="form-group">
+                    <label>Position Number</label>
+                    <input type="number" id="memberPosition" placeholder="1 for first, 2 for second..." min="1" required>
+                </div>
+                <button type="submit" class="submit-btn">Add Member</button>
+            </form>
+            <div class="admin-list" id="membersList"></div>
+        </div>
+
+        <!-- Password Tab -->
+        <div class="tab-content" id="passwordTab">
+            <h3>Change Password</h3>
+            <form id="changePasswordForm">
+                <div class="form-group">
+                    <label>Current Password</label>
+                    <input type="password" id="currentPassword" placeholder="Enter current password" required>
+                </div>
+                <div class="form-group">
+                    <label>New Password</label>
+                    <input type="password" id="newPassword" placeholder="Enter new password" required>
+                </div>
+                <div class="form-group">
+                    <label>Confirm New Password</label>
+                    <input type="password" id="confirmPassword" placeholder="Confirm new password" required>
+                </div>
+                <button type="submit" class="submit-btn">Change Password</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Article Modal -->
+    <div class="modal article-modal" id="articleModal">
+        <div class="modal-content article-modal-content">
+            <button class="close-modal" id="closeArticleModal">
+                <i class="fas fa-times"></i>
+            </button>
+            <div id="articleModalBody">
+                <!-- Article content will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Gallery Modal -->
+    <div class="modal gallery-modal" id="galleryModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>All Gallery Photos</h3>
+                <button class="close-modal" id="closeGalleryModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="gallery-modal-grid" id="galleryModalGrid">
+                <!-- All gallery items will be shown here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Articles Modal -->
+    <div class="modal articles-list-modal" id="articlesListModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>All Articles</h3>
+                <button class="close-modal" id="closeArticlesListModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="articles-modal-grid" id="articlesModalGrid">
+                <!-- All articles will be shown here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Committee Modal -->
+    <div class="modal committee-modal" id="committeeModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>All Committee Members</h3>
+                <button class="close-modal" id="closeCommitteeModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="committee-modal-grid" id="committeeModalGrid">
+                <!-- All committee members will be shown here -->
+            </div>
+        </div>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
